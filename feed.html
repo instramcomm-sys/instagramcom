@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лента • Instagram</title>
+    <link rel="stylesheet" href="style.css"> <style>
+        /* Добавим немного специфичных стилей для ленты прямо здесь */
+        .feed-container { max-width: 500px; margin: 20px auto; }
+        .post { background: white; border: 1px solid #dbdbdb; margin-bottom: 20px; }
+        .post-header { padding: 10px; font-weight: bold; display: flex; align-items: center; }
+        .avatar { width: 32px; height: 32px; background: #ddd; border-radius: 50%; margin-right: 10px; }
+        .post-img { width: 100%; height: auto; display: block; }
+        .post-info { padding: 12px; }
+        .likes { font-weight: bold; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+    <div class="feed-container">
+        <div class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <span>my_coding_project</span>
+            </div>
+            <img src="https://picsum.photos/500/500?random=1" class="post-img" alt="Фото">
+            <div class="post-info">
+                <div class="likes">154 отметки "Нравится"</div>
+                <div><strong>my_coding_project</strong> Мой первый сайт на телефоне! 🚀</div>
+            </div>
+        </div>
+
+        <div class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <span>travel_blog</span>
+            </div>
+            <img src="https://picsum.photos/500/500?random=2" class="post-img" alt="Фото">
+            <div class="post-info">
+                <div class="likes">2,030 отметок "Нравится"</div>
+                <div><strong>travel_blog</strong> Вид просто потрясающий...</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+body {
+    background-color: #fafafa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 350px;
+}
+
+.login-box, .signup-box {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+.logo {
+    font-family: 'Arial', sans-serif; /* В идеале использовать шрифт похожий на скрипт */
+    font-size: 40px;
+    margin: 22px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    background: #fafafa;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    padding: 9px 8px;
+    margin-bottom: 6px;
+    font-size: 12px;
+}
+
+.login-btn {
+    background-color: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.login-btn:disabled {
+    opacity: 0.7;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background-color: #dbdbdb;
+}
+
+.divider p {
+    margin: 0 10px;
+    color: #8e8e8e;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.fb-login {
+    color: #385185;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.forgot-password {
+    font-size: 12px;
+    color: #00376b;
+    text-decoration: none;
+}
+
+.signup-box {
+    margin-top: 10px;
+}
+
+.signup-box a {
+    color: #0095f6;
+    text-decoration: none;
+    font-weight: bold;
+}
